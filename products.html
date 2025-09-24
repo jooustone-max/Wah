@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Management</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <h1>Add Product</h1>
+  <form id="product-form">
+    <input type="text" id="name" placeholder="Product Name" required />
+    <input type="text" id="description" placeholder="Description" />
+    <input type="text" id="sku" placeholder="SKU" />
+    <input type="text" id="barcode" placeholder="Barcode" />
+    <select id="category"></select>
+    <input type="text" id="type" placeholder="Type (Cattle, Poultry, etc)" />
+    <input type="number" id="buy_price" placeholder="Buy Price" />
+    <input type="number" id="sell_price" placeholder="Sell Price" />
+    <button type="submit">Add Product</button>
+  </form>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
